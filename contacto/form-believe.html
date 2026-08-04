@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+	<meta charset="UTF-8">
+    <link href="https://fonts.googleapis.com/css?family=Raleway:500" rel="stylesheet">
+	<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css" integrity="sha384-BVYiiSIFeK1dGmJRAkycuHAHRg32OmUcww7on3RYdg4Va+PmSTsz/K68vbdEjh4u" crossorigin="anonymous">
+	<link rel="stylesheet" href="../css/estilo.css">
+	<title>Formulario</title>
+</head>
+<body>
+	<br>
+	<form action="form-believe.php" method="post">
+		<div class="form-group">
+			 <label for="nombre-b">Nombre:</label>
+			 <input type="text" class="form-control" id="nombre-b" name="nombre" placeholder="Campo oligatorio" required>
+		</div>
+
+		<div class="form-group">
+			 <label for="telefono-b">Teléfono:</label>
+			 <input type="text" class="form-control" id="telefono-b" name="telefono" placeholder="Campo oligatorio" required>
+		</div>
+
+		<div class="form-group">
+			<label for="email-b">E-mail:</label>
+			 <input type="email" class="form-control" id="email-b" name="correo" placeholder="Campo oligatorio" required>
+		</div>
+		
+		<textarea name="contenido" placeholder="Escriba su mensaje" class="form-control" rows="3"></textarea>
+
+		<a target="new" href="../manual-de-tratamiento-de-datos-personales.html">Ver manual de políticas de tratamiento de datos personales</a><br>
+
+		<button id="boton" type="submit" name="boton" value="Enviar mensaje" class="btn btn-primary">Enviar</button>
+
+	</form>
+</body>
+</html>
